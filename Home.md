@@ -3,3 +3,7 @@
 [Github Instruction Notes](https://docs.google.com/document/d/1KEvMtvb9hErvm25ISMBqgG3dayrBeKv_rJbtCTMBmSE/edit?usp=sharing)
 _____________________________
 [Project Spontaneity](https://docs.google.com/document/d/1QNQQN1sIwTQtOJpUViiJJK9ZIZxdI_9EJq4-Idn2j2U/edit?usp=sharing)
+_____________________________
+[Project Requirements](https://docs.google.com/document/d/1lXRPN18YtvkPKrJHTdIYjPeS3b2QI48tH__yY8uWuks/edit?usp=sharing)
+_____________________________
+[Spontaneity Web App](https://docs.google.com/spreadsheets/d/1WM9MQUN0l5VNlDnnzXyOCFGsXy1e_u-qZP77mL33vbM/edit?usp=sharing)
