@@ -8,11 +8,6 @@
 
 
 
-# Unnamed Global Variables
------------------------------
-- [ ] "JQueryized" DOM elements
-
-
 # NON-Global Variables
 -----------------------------
 - [ ] queryURL: multiples of these, all located within their own scope
